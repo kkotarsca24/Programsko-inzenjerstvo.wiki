@@ -25,3 +25,10 @@ Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, uprav
 * * Dovršeno - servis je završen
 * * Fakturirano - račun je izdan
 * Kataloški podaci - skup informacija o pojedinim proizvodima
+
+### 1.4. Reference
+* Primjer postojećeg radnog naloga
+* Dokument opisa problemske domene
+
+### 1.5. Struktura dokumenta
+* 
