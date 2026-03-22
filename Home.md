@@ -89,4 +89,12 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
 FZ-1| Sustav će omogućiti pristup samo zaposlenicima| Sustav osigurava sigurnost podataka i pristup.| Upisom ispravnih korisničkih podataka treba se omogućiti rad u sustavu. U slučaju da korisnik nema korisničke podatke i pristup, on ne može nastaviti rad u sustavu.| 1| Analiza poslovnog procesa
-FZ-2|
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa | Osoba ne može samostalno kreirati račun nego mora postojati račun voditelja koji može dodavati ostale voditelje| | 1 | Analiza poslovnog procesa
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-3| Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom| Proces izrade radnog naloga se digitalizira i smanjuje se broj pogrešaka u papirnatome obliku| | 1| Poslovni zahtjevi
+
