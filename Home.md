@@ -104,4 +104,8 @@ FZ-4| Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-5| | | | |
+FZ-5| Sustav će omogućiti pregledavanje radnog naloga i njegovo ažuriranje | Serviseru je dostupno mijenjati sadržaj radnog naloga i njegov status te omogućuje praćenje stvarnog stanja servisa| Serviser nakon obavljenog posla može ažurirati u sustavu status radnog naloga i može pregledati ostale radne naloge| 1| Poslovni zahtjevi
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-6| 
