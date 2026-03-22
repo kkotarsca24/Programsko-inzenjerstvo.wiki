@@ -88,4 +88,4 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 ## 3. Funkcionalni zahtjevi
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-1| Sustav će omogućiti pristup samo zaposlenicima| 
+FZ-1| Sustav će omogućiti pristup samo zaposlenicima| | | |
