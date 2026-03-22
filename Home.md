@@ -102,7 +102,7 @@ FZ-4| Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-5| Sustav će omogućiti praćenje radnog naloga i njegovo ažuriranje, uključujući napomene | Serviseru je dostupno mijenjati sadržaj radnog naloga i njegov status te omogućuje praćenje stvarnog stanja servisa. Također može dopisivati napomene | Serviser nakon obavljenog posla može ažurirati u sustavu status radnog naloga i može pratiti ostale radne naloge. Također može ostaviti napomene poput "OK", "ZAMJENA" i "NOVO + ZAMJENA"| 1| Poslovni zahtjevi
+FZ-5| Sustav će omogućiti praćenje radnog naloga i njegovo ažuriranje, uključujući napomene | Serviseru je dostupno mijenjati sadržaj radnog naloga i njegov status te omogućuje praćenje stvarnog stanja servisa. Također može dopisivati napomene | Serviser nakon obavljenog posla može ažurirati u sustavu status radnog naloga i može pratiti ostale radne naloge. Također može ostaviti napomene poput "OK", "ZAMJENA" i "NOVO + ZAMJENA" koje se odnose na rezervne dijelove| 1| Poslovni zahtjevi
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
@@ -110,4 +110,8 @@ FZ-6| Sustav će omogućiti generiranje izvještaja o fakturiranim radnim nalozi
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-7| 
+FZ-7| Sustav će omogućiti upravljanje kataloškim podacima | Voditelj ažurira podatke u softveru za dijelove i službena vozila | Voditelj dodaje, briše i uređuje stanje dijelova i službenih vozila koji su onda dostupni na sustavu| 2 | Poslovni zahtjevi
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-8| Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava se prikaz aktivnosti i lakše planiranje za servisera | Sustav automatski generira kalendar s bojama prema statusu radnog naloga. Crvena boja označava da je radni nalog izdan, narančasta označava da je radni nalog u tijeku, žuta označava da je dovršeno, a zelena da je fakturirano
