@@ -100,7 +100,7 @@ FZ-3| Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom|
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-4| | | | |
+FZ-4| Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po statusu| Serviseru mora biti dostupan pregled statusa radnog naloga i lakša raspoređenost putem filtriranja | Serviser pregledava radni nalog i dostupna mu je opcija filtriranja statusa radnog naloga (Izdano, U tijeku, Dovršeno, Fakturirano) | 1 | Poslovni zahtjevi
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
