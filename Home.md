@@ -162,3 +162,7 @@ U idućim verzijama softvera planirano je:
 
 ### 4.6. Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva. 
+
+## 5. Skice zaslona
+### 5.1. Skica zaslona za prijavu u sustav
+
