@@ -31,4 +31,7 @@ Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, uprav
 * Dokument opisa problemske domene
 
 ### 1.5. Struktura dokumenta
-* 
+U **drugom** poglavlju stavljamo u kontekst RNSVM 1.0, razumijevanje njegovih osnovnih funkcionalnosti, uključujemo korisnike, ograničenja i pretpostavke. Cilj poglavlja je čitatelju približiti razumijevanje sustava bez ulasaska u njegove tehničke detalje.
+
+U **trećem** poglavlju se detaljno definiraju funkcionalni zahtjevi RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava, koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
+
