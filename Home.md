@@ -86,4 +86,4 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 ## 3. Funkcionalni zahtjevi
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-1| Sustav omogućava autentifikaciju korisnika putem korisničkog imena i lozinke
+FZ-1| Sustav omogućava autentifikaciju korisnika putem korisničkog imena i lozinke | 
