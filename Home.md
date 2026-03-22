@@ -137,15 +137,28 @@ U idućim verzijama softvera planirano je:
 ## 4. Nefunkcionalni zahtjevi
 ### 4.1. Izgled softvera
 
-Sustav RNSVM 1.0 
+* **NFZ-1** - Sustav će interakciju s korisnikom provoditi putem grafičkog sučelja
+* **NFZ-2** - Sustav će vizualno razlikovati statuse radnih naloga korištenjem različitih boja
 
 ### 4.2. Upotrebljivost softvera
 
+* **NFZ-3** - Sustav će ponuditi mehanizme za smanjenje pogrešaka pri unosu podataka
+* **NFZ-4** - Sustav će omogućiti jednostavno korištenje za olakšavanje prilikom rada 
+
 ### 4.3. Performanse softvera
+
+* **NFZ-5** - Sustav će omogućiti vrijeme odaziva za korisničke aktivnosti unutar 3 sekunde u dobrim uvjetima rada
+* **NFZ-6** - Sustav će biti dostupan 24 sata dnevno kroz cijelu godinu
+* **NFZ-7** - Sustav će omogućiti rad minimalno 10 korisnika bez pada performansi
 
 ### 4.4. Izvođenje softvera i okruženje
 
+* **NFZ-8** - Sustav će raditi na računalima s instaliranim Windows operacijskim sustavom te putem web preglednika
+
 ### 4.5. Sigurnost i privatnost
+
+* **NFZ-9** - Sustav će osigurati zaštitu podataka u skladu s GDPR-om
+* **NFZ-10** - Sustav će osigurati pristup podacima samo ovlaštenim korisnicima u skladu s njihovim ovlastima
 
 ### 4.6. Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva. 
