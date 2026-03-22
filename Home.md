@@ -114,4 +114,10 @@ FZ-7| Sustav će omogućiti upravljanje kataloškim podacima | Voditelj ažurira
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-8| Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava se prikaz aktivnosti i lakše planiranje za servisera | Sustav automatski generira kalendar s bojama prema statusu radnog naloga. Crvena boja označava da je radni nalog izdan, narančasta označava da je radni nalog u tijeku, žuta označava da je dovršeno, a zelena da je fakturirano
+FZ-8| Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava se prikaz aktivnosti i lakše planiranje za servisera | Sustav automatski generira kalendar s bojama prema statusu radnog naloga. Crvena boja označava da je radni nalog izdan, narančasta označava da je radni nalog u tijeku, žuta označava da je dovršeno, a zelena da je fakturirano | 3 | Zahtjevi servisera
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-8| Sustav će omogućiti predviđanje trajanja servisa na temelju prethodnih sličnih servisa | Bolji raspored servisa i organizacija servisera | Serviser nakon što obavi servis zapisuje trajanje servisa te se prema tome izračunava prosječno vrijeme potrebno za određeni servis| 3 | Zahtjevi servisera
+
+##
