@@ -9,13 +9,16 @@
 
 ## 1. UVOD
 ### 1.1. Svrha
+
 Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za određenog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću koji se bave radnim nalozima. 
 
 ### 1.2. Opseg
+
 Softversko rješenje se razvija kao potpuno novi interni sustav za tvrtku koja se bavi servisiranjem veš mašina. Novi bi sustav zamijenio stari način ručne izrade papirnatih radnih naloga sa sustavom za digitalne radne naloge. Naziv softverskog rješenja je RNSVM 1.0 (Radni nalog za servis veš mašina). Razlog izrade softvera je trenutni način izrade radnih naloga koji je spor i skloniji greškama nego digitalni način. Stoga novi sustav bi trebao popraviti brzinu obrade podataka, smanjiti broj grešaka, popraviti praćenje statusa kao na primjer obavještavanje voditelja o tome kada pokrenuti fakturiranje. Sustav bi koristili voditelji i radnici, odnosno serviseri veš mašina. 
 Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, upravljanje kataloškim podacima u softveru, upravljanje serviserima, dijelovima (voditelj), praćenje statusa radnog naloga (Izdano -> U tijeku -> Dovršeno -> Fakturirano), filtriranje naloga po statusu, obavještavanje za dovršene naloge. Sustav ne bi uključivao online plaćanje i samostalnu izradu svog korisničkog računa, zbog neovlaštenog prijavljivanja u sustav. Dobrobiti koje bi sustav donio su brzina i jednostavnost procesa izrade radnih naloga, bolja preglednost i manji broj mogućih greška.
 
 ### 1.3. Definicije, akronimi i skraćenice
+
 * RNSVM 1.0 - naziv softverskog rješenja, kratica za "Radni Nalog za Servis Veš Mašina"
 * SRS dokument - dokument koji opisuje zahtjeve
 * Radni nalog - službeni dokument tvrtke koji opisuje detalje vezane uz zadatak održavanja, jasne upute za tehničare
@@ -29,10 +32,12 @@ Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, uprav
 * Kataloški podaci - skup informacija o pojedinim proizvodima
 
 ### 1.4. Reference
+
 * Primjer postojećeg radnog naloga
 * Dokument opisa problemske domene
 
 ### 1.5. Struktura dokumenta
+
 U **drugom** poglavlju stavljamo u kontekst RNSVM 1.0, razumijevanje njegovih osnovnih funkcionalnosti. Također uključujemo korisnike, ograničenja i pretpostavke. Cilj poglavlja je čitatelju približiti razumijevanje sustava bez ulasaska u njegove tehničke detalje.
 
 U **trećem** poglavlju detaljno definiramo funkcionalne zahtjeve RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore, odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
@@ -46,9 +51,11 @@ U **petom** poglavlju prikazujemo skice korisničkog sučelja RNSVM 1.0 sustava.
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
+
 Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za postojeći papirnati način izrade, izdavanje i obrade radnih naloga u poduzeću za servisiranje veš mašina. Trenutno se u poduzeću ručno ispunjavaju radni nalozi. Softversko rješenje bi bilo napravljeno na način da bi moglo koristiti vanjske sustave i softver. Na primjer, sustav bi koristio standardne softverske tehnologije koje uključuju DBMS, sustav za upravljanje bazom podataka za pohranu podataka o radnim nalozima i korisnicima, operacijski sustav Windows i implementirala bi se kao web aplikacija tako da bi se moglo pristupiti putem web preglednika. Sustav bi se koristio na računalima pa nije potreban poseban hardver ili komunikacijske tehnologije već bi se oslanjao na mrežu za razmjenu podataka.
 
 ### 2.2. Funkcije proizvoda
+
 Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja RNSVM 1.0 očekuju sljedeće mogućnosti: 
 * Autentifikacija korisnika
 * Upravljanje korisnicima sustava
@@ -61,7 +68,15 @@ Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja R
 * Fakturiranje naloga
 
 ### 2.3. Karakteristike korisnika
+
 Korisnici koji će koristiti softversko rješenje RNSVM 1.0 su voditelji u poduzeću za servis veš mašina. S obzirom da je voditelj korisnik s administrativnim ovlastima u sustavu, njegove odgovornosti su upravljanje korisnicima, kreiranje i dodjela radnih naloga, upravljanje kataloškim podacima i fakturiranje radnih naloga. Također i serviseri će biti korisnici softverskog rješenja, ali ne u administrativnoj ulozi. Njihova uloga biti će pregledati radne naloge, ažurirati status tih radnih naloga i unositi podatke. Razlika između ta 2 korisnika je u tome što voditelji će koristiti to softversko rješenje za upravljanje sustavom i imat će širi spektar funkcionalnosti sustava, dok će serviseri koristiti sustav za izvršavanje servisa. 
 
 ### 2.4. Ograničenja
-Sustav RNSVM 1.0 podrazumijeva rad s podacima o korisnicima, klijentima i izvršenim servisima, zbog čega je potrebno osigurati zaštitu osobnih podataka u skladu s važećim propisima, uključujući GDPR. Pristup podacima mora biti omogućen samo ovlaštenim korisnicima putem odgovarajuće autentifikacije i autorizacije. Sustav se koristi računalima pa se ne očekuju hardverska ograničenja, ali potrebno je osigurati stabilan internet za ispravan rad sustava. Također, potrebno je osigurati pouzdan rad sustava odnosno spriječiti gubitak podataka. 
+
+Sustav RNSVM 1.0 podrazumijeva rad s podacima o korisnicima, klijentima i izvršenim servisima, zbog čega je potrebno osigurati zaštitu osobnih podataka u skladu s važećim propisima, uključujući GDPR. Pristup podacima mora biti omogućen samo ovlaštenim korisnicima putem odgovarajuće autentifikacije i autorizacije. Sustav se koristi računalima pa se ne očekuju hardverska ograničenja, ali potrebno je osigurati stabilan internet za ispravan rad sustava. Također, potrebno je osigurati pouzdan rad sustava odnosno spriječiti gubitak podataka.
+
+### 2.5. Pretpostavke i ovisnosti 
+
+### 2.6. Ostalo
+
+Nema potrebe za elaboracijom dodatnih aspekata. 
