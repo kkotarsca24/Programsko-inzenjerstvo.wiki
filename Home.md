@@ -88,4 +88,5 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 ## 3. Funkcionalni zahtjevi
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-1| Sustav će omogućiti pristup samo zaposlenicima| | | |
+FZ-1| Sustav će omogućiti pristup samo zaposlenicima| Sustav osigurava sigurnost podataka i pristup.| Upisom ispravnih korisničkih podataka treba se omogućiti rad u sustavu. U slučaju da korisnik nema korisničke podatke i pristup, on ne može nastaviti rad u sustavu.| 1| Analiza poslovnog procesa
+FZ-2|
