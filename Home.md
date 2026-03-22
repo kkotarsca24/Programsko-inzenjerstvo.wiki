@@ -169,12 +169,12 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ![prijava u sustav](https://github.com/user-attachments/assets/3dee53c2-8a52-4e02-8440-47b65e68ada8)
 
 ### 5.2. Skica zaslona pregleda radnih naloga (početni ekran voditelja)
-![pregled radnih naloga](https://github.com/user-attachments/assets/73d4a42a-0c08-4147-bb13-804f15b7e7a2)
+![pregled radnih naloga voditelja](https://github.com/user-attachments/assets/73d4a42a-0c08-4147-bb13-804f15b7e7a2)
 
 ### 5.3. Skica zaslona kreiranja radnog naloga
 ![kreiranje radnog naloga](https://github.com/user-attachments/assets/94555dfd-2970-4448-9c79-63160f2b4427)
 
 ### 5.4. 
-![pregled radnih naloga](https://github.com/user-attachments/assets/8f0c780f-877f-4217-b8c1-d8b8e9014932)
+![pregled aktivnih radnih naloga servisera](https://github.com/user-attachments/assets/f706617d-e179-4306-aebc-1205f3299045)
 
 
