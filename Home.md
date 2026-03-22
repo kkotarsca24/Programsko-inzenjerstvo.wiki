@@ -174,7 +174,7 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ### 5.3. Skica zaslona kreiranja radnog naloga
 ![kreiranje radnog naloga](https://github.com/user-attachments/assets/94555dfd-2970-4448-9c79-63160f2b4427)
 
-### 5.4. 
+### 5.4. Skica zaslona pregleda radnih naloga (početni ekran servisera)
 ![pregled aktivnih radnih naloga servisera](https://github.com/user-attachments/assets/f706617d-e179-4306-aebc-1205f3299045)
 
 
