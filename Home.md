@@ -96,7 +96,7 @@ FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih raču
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-3| Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom| Proces izrade radnog naloga se digitalizira i smanjuje se broj pogrešaka u papirnatome obliku| | 1| Poslovni zahtjevi
+FZ-3| Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom| Proces izrade radnog naloga se digitalizira i smanjuje se broj pogrešaka u papirnatome obliku| Voditelj kreira radni nalog i provjerava je li radni nalog dostupan serviseru | 1| Poslovni zahtjevi
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
