@@ -5,6 +5,8 @@
 #### Autor: Karlo Kotaršćak
 #### Datum: 23.3.2026.
 
+
+
 ## 1. UVOD
 ### 1.1. Svrha
 Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za danog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću jer se oni bave radnim nalozima. 
@@ -33,9 +35,16 @@ Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, uprav
 ### 1.5. Struktura dokumenta
 U **drugom** poglavlju stavljamo u kontekst RNSVM 1.0, razumijevanje njegovih osnovnih funkcionalnosti, uključujemo korisnike, ograničenja i pretpostavke. Cilj poglavlja je čitatelju približiti razumijevanje sustava bez ulasaska u njegove tehničke detalje.
 
-U **trećem** poglavlju detaljno definiramo funkcionalne zahtjeve RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava, koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
+U **trećem** poglavlju detaljno definiramo funkcionalne zahtjeve RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
 
 U **četvrtom** poglavlju definiramo nefunkcionalne zahtjeve RNSVM 1.0 sustava. Ti zahtjevi nam opisuju kvalitetu sustava, izgled, upotrebljivost, performanse, okruženje i sigurnost samog sustava, a njegove funkcionalnosti se u ovom poglavlju ne opisuju. 
 
 U **petom** poglavlju prikazujemo skice korisničkog sučelja RNSVM 1.0 sustava. Skice služe za vizualizaciju funkcionalnosti i interakcije korisnika sa samim sustavom. 
+
+
+
+
+## 2. Općeniti opis
+### 2.1. Perspektiva proizvoda
+ 
 
