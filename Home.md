@@ -134,3 +134,18 @@ U idućim verzijama softvera planirano je:
 * **FZ-8** - Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava se prikaz aktivnosti i lakše planiranje za servisera
 * **FZ-9** - Sustav će omogućiti predviđanje trajanja servisa na temelju prethodnih sličnih servisa 
 
+## 4. Nefunkcionalni zahtjevi
+### 4.1. Izgled softvera
+
+Sustav RNSVM 1.0 
+
+### 4.2. Upotrebljivost softvera
+
+### 4.3. Performanse softvera
+
+### 4.4. Izvođenje softvera i okruženje
+
+### 4.5. Sigurnost i privatnost
+
+### 4.6. Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva. 
