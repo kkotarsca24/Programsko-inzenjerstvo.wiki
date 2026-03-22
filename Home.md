@@ -118,6 +118,15 @@ FZ-8| Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-8| Sustav će omogućiti predviđanje trajanja servisa na temelju prethodnih sličnih servisa | Bolji raspored servisa i organizacija servisera | Serviser nakon što obavi servis zapisuje trajanje servisa te se prema tome izračunava prosječno vrijeme potrebno za određeni servis| 3 | Zahtjevi servisera
+FZ-9| Sustav će omogućiti predviđanje trajanja servisa na temelju prethodnih sličnih servisa | Bolji raspored servisa i organizacija servisera | Serviser nakon što obavi servis zapisuje trajanje servisa te se prema tome izračunava prosječno vrijeme potrebno za određeni servis| 3 | Zahtjevi servisera
 
-##
+### 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera bit će realizirani zahtjevi s najvećim prioritetom. To su:
+**FZ-1** - Sustav će omogućiti pristup samo zaposlenicima
+**FZ-2** - Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa 
+**FZ-3** - Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom
+**FZ-4** - Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po statusu
+**FZ-5** - Sustav će omogućiti praćenje radnog naloga i njegovo ažuriranje, uključujući napomene 
+**FZ-6** - Sustav će omogućiti generiranje izvještaja o fakturiranim radnim nalozima
+**FZ-7** - Sustav će omogućiti upravljanje kataloškim podacima | Voditelj ažurira podatke u softveru za dijelove i službena vozila 
+
