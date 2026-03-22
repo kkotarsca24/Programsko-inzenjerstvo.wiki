@@ -7,4 +7,7 @@
 
 ## 1. UVOD
 ### 1.1. Svrha
-Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će
+Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za danog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću jer se oni bave radnim nalozima. 
+
+### 1.2. Opseg
+Softversko rješenje se razvija kao potpuno novi interni sustav za tvrtku koja se bavi servisiranjem veš mašina. Novi sustav bi zamijenio stari način ručne izrade papirnatih radnih naloga sa sustavom za digitalne radne naloge. Naziv softverskog rješenja je RNSVM 1.0 (Radni nalog za servis veš mašina). Softver se radi za
