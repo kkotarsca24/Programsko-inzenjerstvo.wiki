@@ -63,7 +63,6 @@ Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja R
 * Pregled radnog naloga i filtriranje po statusu radnog naloga
 * Praćenje i promjena statusa radnog naloga
 * Generiranje izvještaja o fakturiranim radnim nalozima 
-* Pregled statističkih podataka o učestalosti kvarova
 * Upravljanje kataloškim podacima
 * Dodavanje fotografija kvarova i zamijenjenih dijelova
 * Pregled vizualnog kalendara radnih naloga
@@ -104,8 +103,12 @@ FZ-4| Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-5| Sustav će omogućiti pregledavanje radnog naloga i njegovo ažuriranje | Serviseru je dostupno mijenjati sadržaj radnog naloga i njegov status te omogućuje praćenje stvarnog stanja servisa| Serviser nakon obavljenog posla može ažurirati u sustavu status radnog naloga i može pregledati ostale radne naloge| 1| Poslovni zahtjevi
+FZ-5| Sustav će omogućiti praćenje radnog naloga i njegovo ažuriranje | Serviseru je dostupno mijenjati sadržaj radnog naloga i njegov status te omogućuje praćenje stvarnog stanja servisa| Serviser nakon obavljenog posla može ažurirati u sustavu status radnog naloga i može pratiti ostale radne naloge| 1| Poslovni zahtjevi
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-6| 
+FZ-6| Sustav će omogućiti generiranje izvještaja o fakturiranim radnim nalozima | Na temelju fakturiranih radnih naloga voditelj može napisati izvještaj za lakši pregled radnih naloga| Provjerava se usklađenost podataka u izvještajima i radnim nalozima | 2 | Poslovni zahtjevi
+
+Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
+-|-|-|-|-|-
+FZ-7| 
