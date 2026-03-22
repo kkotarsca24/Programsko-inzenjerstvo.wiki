@@ -7,7 +7,7 @@
 
 
 
-## 1. UVOD
+## 1. Uvod
 ### 1.1. Svrha
 
 Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za određenog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću koji se bave radnim nalozima. 
