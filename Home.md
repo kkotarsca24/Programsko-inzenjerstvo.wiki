@@ -16,7 +16,7 @@ Softversko rješenje se razvija kao potpuno novi interni sustav za tvrtku koja s
 Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, upravljanje kataloškim podacima u softveru, upravljanje serviserima, dijelovima (voditelj), praćenje statusa radnog naloga (Izdano -> U tijeku -> Dovršeno -> Fakturirano), filtriranje naloga po statusu, obavještavanje za dovršene naloge. Sustav ne bi uključivao online plaćanje i samostalnu izradu svog korisničkog računa, zbog neovlaštenog prijavljivanja u sustav. Dobrobiti koje bi sustav donio su brzina i jednostavnost procesa izrade radnih naloga, bolja preglednost i manji broj mogućih greška.
 
 ### 1.3. Definicije, akronimi i skraćenice
-* RNSVM 1.0 - naziv softverskog rješenje, kratica za "Radni Nalog za Servis Veš Mašina"
+* RNSVM 1.0 - naziv softverskog rješenja, kratica za "Radni Nalog za Servis Veš Mašina"
 * SRS dokument - dokument koji opisuje zahtjeve
 * Radni nalog - službeni dokument tvrtke koji opisuje detalje vezane uz zadatak održavanja, jasne upute za tehničare
 * Voditelj - osoba koja upravlja radnim procesom 
