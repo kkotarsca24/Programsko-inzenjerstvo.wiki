@@ -92,7 +92,7 @@ FZ-1| Sustav će omogućiti pristup samo zaposlenicima| Sustav osigurava sigurno
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa | Osoba ne može samostalno kreirati račun nego mora postojati račun voditelja koji može dodavati ostale voditelje| | 1 | Analiza poslovnog procesa
+FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa | Osoba ne može samostalno kreirati račun nego mora postojati račun voditelja koji može dodavati ostale voditelje| Sustav provjerava identitet voditelja tako što se on prijavi sa svojim korisničkim imenom i lozinkom| 1 | Analiza poslovnog procesa
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
@@ -100,8 +100,8 @@ FZ-3| Sustav će omogućiti kreiranje, uređivanje i upravljanje radnim nalogom|
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-4| 
+FZ-4| | | | |
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-5|
+FZ-5| | | | |
