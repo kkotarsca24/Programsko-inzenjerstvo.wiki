@@ -50,11 +50,11 @@ Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za 
 
 ### 2.2. Funkcije proizvoda
 Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja RNSVM 1.0 očekuju sljedeće mogućnosti: 
-* Autentifikacija i autorizacija korisnika
+* Autentifikacija korisnika
 * Upravljanje korisnicima sustava
 * Kreiranje i upravljane radnim nalogom
 * Pregled radnog naloga
-* Praćenje statusa 
+* Praćenje statusa radnog naloga
 * Filtriranje radnih naloga po statusu
 * Ažuriranje radnih naloga od strane servisera
 * Upravljanje kataloškim podacima
