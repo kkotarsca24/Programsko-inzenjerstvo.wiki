@@ -167,6 +167,8 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ### 5.1. Skica zaslona za prijavu u sustav
 ![prijava u sustav](https://github.com/user-attachments/assets/3dee53c2-8a52-4e02-8440-47b65e68ada8)
 
-### 5.2. 
+### 5.2. Skica kreiranja radnog naloga
+
+![kreiranje radnog naloga](https://github.com/user-attachments/assets/94555dfd-2970-4448-9c79-63160f2b4427)
 
 
