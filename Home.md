@@ -9,11 +9,11 @@
 
 ## 1. UVOD
 ### 1.1. Svrha
-Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za danog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću jer se oni bave radnim nalozima. 
+Svrha SRS dokumenta je ukazati na potrebu za izradu softvera koji će olakšati poduzeću unos potrebnih podataka i automatsku izradu radnog naloga za određenog servisera. Dokument želi prikazati problem kako bi pomogao poduzeću ubrzati proces izrade radnih naloga i povećati njihovu jednostavnost. Ciljana skupina specifikacije zahtjeva, tj. ciljana skupina čitatelja ovog dokumenta su projektni menadžeri, programeri koji će pokušati naći softversko rješenje i voditelji u poduzeću koji se bave radnim nalozima. 
 
 ### 1.2. Opseg
-Softversko rješenje se razvija kao potpuno novi interni sustav za tvrtku koja se bavi servisiranjem veš mašina. Novi sustav bi zamijenio stari način ručne izrade papirnatih radnih naloga sa sustavom za digitalne radne naloge. Naziv softverskog rješenja je RNSVM 1.0 (Radni nalog za servis veš mašina). Razlog izrade softvera je trenutni način izrade radnih naloga, stoga novi sustav bi trebao popraviti brzinu obrade, smanjanjiti broja grešaka, popraviti praćenje statusa (npr. obavještavanje voditelja o tome kada pokrenuti fakturiranje). Sustav bi koristili voditelji i radnici. 
-Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, upravljanje kataloškim podacima u softveru, upravljanje serviserima, dijelovima i vozilima (voditelj), praćenje statusa radnog naloga (Izdano -> U tijeku -> Dovršeno -> Fakturirano), filtriranje naloga po statusu, obavještavanje za dovršene naloge. Sustav ne bi uključivao online plaćanje i samostalnu izradu svog korisničkog računa, zbog neovlaštenog ulogiravanja u sustav. Dobrobiti koje bi sustav doprinosio su ubrzanost i jednostavnost procesa izrade radnih naloga, bolja preglednost i manji broj mogućih greška.
+Softversko rješenje se razvija kao potpuno novi interni sustav za tvrtku koja se bavi servisiranjem veš mašina. Novi bi sustav zamijenio stari način ručne izrade papirnatih radnih naloga sa sustavom za digitalne radne naloge. Naziv softverskog rješenja je RNSVM 1.0 (Radni nalog za servis veš mašina). Razlog izrade softvera je trenutni način izrade radnih naloga, stoga novi sustav bi trebao popraviti brzinu obrade, smanjanjiti broja grešaka, popraviti praćenje statusa (npr. obavještavanje voditelja o tome kada pokrenuti fakturiranje). Sustav bi koristili voditelji i radnici. 
+Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, upravljanje kataloškim podacima u softveru, upravljanje serviserima, dijelovima (voditelj), praćenje statusa radnog naloga (Izdano -> U tijeku -> Dovršeno -> Fakturirano), filtriranje naloga po statusu, obavještavanje za dovršene naloge. Sustav ne bi uključivao online plaćanje i samostalnu izradu svog korisničkog računa, zbog neovlaštenog ulogiravanja u sustav. Dobrobiti koje bi sustav doprinosio su ubrzanost i jednostavnost procesa izrade radnih naloga, bolja preglednost i manji broj mogućih greška.
 
 ### 1.3. Definicije, akronimi i skraćenice
 * RNSVM 1.0 - naziv softverskog rješenje, kratica za "Radni Nalog za Servis Veš Mašina"
@@ -50,6 +50,13 @@ Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za 
 
 ### 2.2. Funkcije proizvoda
 Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja RNSVM 1.0 očekuju sljedeće mogućnosti: 
-* Upravljanje korisnicima sustava
 * Autentifikacija i autorizacija korisnika
+* Upravljanje korisnicima sustava
+* Kreiranje i upravljane radnim nalogom
+* Pregled radnog naloga
+* Praćenje statusa 
+* Filtriranje radnih naloga po statusu
+* Ažuriranje radnih naloga od strane servisera
+* Upravljanje kataloškim podacima
+* Fakturiranje naloga
 
