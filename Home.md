@@ -60,12 +60,14 @@ Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja R
 * Autentifikacija korisnika
 * Upravljanje korisnicima sustava
 * Kreiranje i upravljane radnim nalogom
-* Pregled radnog naloga
-* Praćenje statusa radnog naloga
-* Filtriranje radnih naloga po statusu
-* Ažuriranje radnih naloga od strane servisera
+* Pregled radnog naloga i filtriranje po statusu radnog naloga
+* Praćenje i promjena statusa radnog naloga
+* Generiranje izvještaja o fakturiranim radnim nalozima 
+* Pregled statističkih podataka o učestalosti kvarova
 * Upravljanje kataloškim podacima
-* Fakturiranje naloga
+* Dodavanje fotografija kvarova i zamijenjenih dijelova
+* Pregled vizualnog kalendara radnih naloga
+* Opcija predviđanja trajanja servisa na temelju statistike prethodnih servisa
 
 ### 2.3. Karakteristike korisnika
 
