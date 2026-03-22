@@ -76,7 +76,7 @@ Korisnici koji će koristiti softversko rješenje RNSVM 1.0 su voditelji u poduz
 Sustav RNSVM 1.0 podrazumijeva rad s podacima o korisnicima, klijentima i izvršenim servisima, zbog čega je potrebno osigurati zaštitu osobnih podataka u skladu s važećim propisima, uključujući GDPR. Pristup podacima mora biti omogućen samo ovlaštenim korisnicima putem odgovarajuće autentifikacije i autorizacije. Sustav se koristi računalima pa se ne očekuju hardverska ograničenja, ali potrebno je osigurati stabilan internet za ispravan rad sustava. Također, potrebno je osigurati pouzdan rad sustava odnosno spriječiti gubitak podataka.
 
 ### 2.5. Pretpostavke i ovisnosti 
-
+Poslovni proces servisiranja veš mašina unaprijed je definiran i ne očekuju se promjene tokom razvoja sustava RNSVM 1.0, pa se zato ne predviđaju izvanredne promjene funkcionalnih zahtjeva. Pretpostavlja se da tehnološka rješenja kao što su baze podataka i platforma ostati stabilne tijekom razdoblja izrade te se ne očekuju promjene koje bi utjecale na zahtjeve.
 ### 2.6. Ostalo
 
 Nema potrebe za elaboracijom dodatnih aspekata. 
