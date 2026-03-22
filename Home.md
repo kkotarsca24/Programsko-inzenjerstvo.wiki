@@ -175,5 +175,6 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 ![kreiranje radnog naloga](https://github.com/user-attachments/assets/94555dfd-2970-4448-9c79-63160f2b4427)
 
 ### 5.4. 
+![pregled radnih naloga](https://github.com/user-attachments/assets/8f0c780f-877f-4217-b8c1-d8b8e9014932)
 
 
