@@ -88,11 +88,11 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 ## 3. Funkcionalni zahtjevi
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-1| Sustav će omogućiti pristup samo zaposlenicima| Sustav osigurava sigurnost podataka i pristup.| Upisom ispravnih korisničkih podataka treba se omogućiti rad u sustavu. U slučaju da korisnik nema korisničke podatke i pristup, on ne može nastaviti rad u sustavu.| 1| Analiza poslovnog procesa
+FZ-1| Sustav će omogućiti pristup samo zaposlenicima| Sustav osigurava sigurnost podataka i pristup.| Upisom ispravnih korisničkih podataka treba se omogućiti rad u sustavu. U slučaju da korisnik nema korisničke podatke i pristup, on ne može nastaviti rad u sustavu.| 1| Baza zaposlenika
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
-FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa | Osoba ne može samostalno kreirati račun nego mora postojati račun voditelja koji može dodavati ostale voditelje| Sustav provjerava identitet voditelja tako što se on prijavi sa svojim korisničkim imenom i lozinkom| 1 | Analiza poslovnog procesa
+FZ-2| Sustav će omogućiti voditelju kreiranje i uređivanje korisničkih računa | Osoba ne može samostalno kreirati račun nego mora postojati račun voditelja koji može dodavati ostale voditelje| Sustav provjerava identitet voditelja tako što se on prijavi sa svojim korisničkim imenom i lozinkom| 1 | Baza zaposlenika
 
 Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet [1-5] | Izvor
 -|-|-|-|-|-
