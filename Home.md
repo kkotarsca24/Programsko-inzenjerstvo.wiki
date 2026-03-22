@@ -33,11 +33,11 @@ Sustav bi radio unos i generiranje radnih naloga, upravljanje korisnicima, uprav
 * Dokument opisa problemske domene
 
 ### 1.5. Struktura dokumenta
-U **drugom** poglavlju stavljamo u kontekst RNSVM 1.0, razumijevanje njegovih osnovnih funkcionalnosti, uključujemo korisnike, ograničenja i pretpostavke. Cilj poglavlja je čitatelju približiti razumijevanje sustava bez ulasaska u njegove tehničke detalje.
+U **drugom** poglavlju stavljamo u kontekst RNSVM 1.0, razumijevanje njegovih osnovnih funkcionalnosti. Također uključujemo korisnike, ograničenja i pretpostavke. Cilj poglavlja je čitatelju približiti razumijevanje sustava bez ulasaska u njegove tehničke detalje.
 
-U **trećem** poglavlju detaljno definiramo funkcionalne zahtjeve RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
+U **trećem** poglavlju detaljno definiramo funkcionalne zahtjeve RNSVM 1.0 sustava. Svaki zahtjev opisuje jednu konkretnu funkcionalnost tog sustava koja sadrži obrazloženje, način provjere, prioritet zahtjeva i izvore, odnosno porijeklo zahtjeva. Svaki zahtjev sadrži i svoj identifikator kako bi se moglo lakše pratiti kroz razvoj i testiranje.
 
-U **četvrtom** poglavlju definiramo nefunkcionalne zahtjeve RNSVM 1.0 sustava. Ti zahtjevi nam opisuju kvalitetu sustava, izgled, upotrebljivost, performanse, okruženje i sigurnost samog sustava, a njegove funkcionalnosti se u ovom poglavlju ne opisuju. 
+U **četvrtom** poglavlju definiramo nefunkcionalne zahtjeve RNSVM 1.0 sustava. Ti zahtjevi opisuju nam kvalitetu sustava, izgled, upotrebljivost, performanse, okruženje i sigurnost samog sustava, a njegove funkcionalnosti se u ovom poglavlju ne opisuju. 
 
 U **petom** poglavlju prikazujemo skice korisničkog sučelja RNSVM 1.0 sustava. Skice služe za vizualizaciju funkcionalnosti i interakcije korisnika sa samim sustavom. 
 
@@ -46,7 +46,7 @@ U **petom** poglavlju prikazujemo skice korisničkog sučelja RNSVM 1.0 sustava.
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
-Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za postojeći papirnati način izrade, izdavanje i obrade radnih naloga u poduzeću za servisiranje veš mašina. Trenutno se u poduzeću ručno ispunjavaju radni nalozi. Softversko rješenje bi bilo napravljeno na način da bi moglo koristiti vanjske sustave i softver. Naprimjer, sustav bi koristio standardne softverske tehnologije koje uključuju DBMS, sustav za upravljanje bazom podataka za pohranu podataka o radnim nalozima i korisnicima, operacijski sustav Windows i implementirala bi se kao web aplikacija tako da bi se moglo pristupiti putem web preglednika. Sustav bi se koristio na računalima stoga nije potrebna poseban hardver ili komunikacijske tehnologije već bi se oslanjao na mrežu za razmjenu podataka.
+Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za postojeći papirnati način izrade, izdavanje i obrade radnih naloga u poduzeću za servisiranje veš mašina. Trenutno se u poduzeću ručno ispunjavaju radni nalozi. Softversko rješenje bi bilo napravljeno na način da bi moglo koristiti vanjske sustave i softver. Na primjer, sustav bi koristio standardne softverske tehnologije koje uključuju DBMS, sustav za upravljanje bazom podataka za pohranu podataka o radnim nalozima i korisnicima, operacijski sustav Windows i implementirala bi se kao web aplikacija tako da bi se moglo pristupiti putem web preglednika. Sustav bi se koristio na računalima pa nije potreban poseban hardver ili komunikacijske tehnologije već bi se oslanjao na mrežu za razmjenu podataka.
 
 ### 2.2. Funkcije proizvoda
 Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja RNSVM 1.0 očekuju sljedeće mogućnosti: 
@@ -61,3 +61,6 @@ Budući korisnici poduzeća servisiranja veš mašina od softverskog rješenja R
 * Fakturiranje naloga
 
 ### 2.3. Karakteristike korisnika
+Korisnici koji će koristiti softversko rješenje RNSVM 1.0 su voditelji u poduzeću za servis veš mašina. S obzirom da je voditelj korisnik s administrativnim ovlastima u sustavu, njegove odgovornosti su upravljanje korisnicima, kreiranje i dodjela radnih naloga, upravljanje kataloškim podacima i fakturiranje radnih naloga. Također i serviseri će biti korisnici softverskog rješenja, ali ne u administrativnoj ulozi. Njihova uloga biti će pregledati radne naloge, ažurirati status tih radnih naloga i unositi podatke. Razlika između ta 2 korisnika je u tome što voditelji će koristiti to softversko rješenje za upravljanje sustavom i imat će širi spektar funkcionalnosti sustava, dok će serviseri koristiti sustav za izvršavanje servisa. 
+
+### 2.4. Ograničenja
