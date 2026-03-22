@@ -46,5 +46,6 @@ U **petom** poglavlju prikazujemo skice korisničkog sučelja RNSVM 1.0 sustava.
 
 ## 2. Općeniti opis
 ### 2.1. Perspektiva proizvoda
- 
+Sustav RNSVM 1.0 predstavlja samostalno softversko rješenje koje je zamjena za postojeći papirnati način izrade, izdavanje i obrade radnih naloga u poduzeću za servisiranje veš mašina. Trenutno se u poduzeću ručno ispunjavaju radni nalozi. Softversko rješenje bi bilo napravljeno na način da bi moglo koristiti vanjske sustave i softver. Naprimjer, sustav bi koristio standardne softverske tehnologije koje uključuju DBMS, sustav za upravljanje bazom podataka za pohranu podataka o radnim nalozima i korisnicima, operacijski sustav Windows i implementirala bi se kao web aplikacija tako da bi se moglo pristupiti putem web preglednika. Sustav bi se koristio na računalima stoga nije potrebna poseban hardver ili komunikacijske tehnologije već bi se oslanjao na mrežu za razmjenu podataka.
 
+### 2.2. Funkcije proizvoda
