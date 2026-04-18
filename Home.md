@@ -128,10 +128,10 @@ U inicijalnoj verziji softvera bit će realizirani zahtjevi s najvećim priorite
 * **FZ-4** - Sustav će omogućiti pregled radnog naloga i filtriranje radnog naloga po statusu
 * **FZ-5** - Sustav će omogućiti praćenje radnog naloga i njegovo ažuriranje, uključujući napomene 
 * **FZ-6** - Sustav će omogućiti generiranje izvještaja o fakturiranim radnim nalozima
-* **FZ-7** - Sustav će omogućiti upravljanje kataloškim podacima | Voditelj ažurira podatke u softveru za dijelove i službena vozila 
+* **FZ-7** - Sustav će omogućiti upravljanje kataloškim podacima 
 
 U idućim verzijama softvera planirano je: 
-* **FZ-8** - Sustav će omogućiti pregled vizualnog kalendara radnih naloga| Olakšava se prikaz aktivnosti i lakše planiranje za servisera
+* **FZ-8** - Sustav će omogućiti pregled vizualnog kalendara radnih naloga
 * **FZ-9** - Sustav će omogućiti predviđanje trajanja servisa na temelju prethodnih sličnih servisa 
 
 ## 4. Nefunkcionalni zahtjevi
